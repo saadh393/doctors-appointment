@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon main.js"
+    "start": "node init && nodemon main.js"
   },
   "keywords": [],
   "author": "",
